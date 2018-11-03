@@ -5,7 +5,7 @@ Paquete de Java versión=2.0.2
 
 ***
 
-**`https://github.com/DavidBermejoS/PracticaBuscaminas-BASE18-19/blob/master/jar/PracticaBuscaminas-BASE18-19.jar`**
+**https://github.com/DavidBermejoS/PracticaBuscaminas-BASE18-19/blob/master/jar/PracticaBuscaminas-BASE18-19.jar**
 
 ***
 
@@ -17,6 +17,6 @@ Paquete de ejecutable para windows versión=2.0.2
 
 ***
 
-** https://github.com/DavidBermejoS/PracticaBuscaminas-BASE18-19/blob/master/files_jar_exe/Buscaminas.exe
+** https://github.com/DavidBermejoS/PracticaBuscaminas-BASE18-19/blob/master/files_jar_exe/Buscaminas.exe**
 
 ***
